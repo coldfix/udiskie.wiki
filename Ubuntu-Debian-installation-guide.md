@@ -15,19 +15,19 @@ append this:
 
 ```
 [mount]
-Identity=unix-user:*
+Identity=unix-user:plugdev
 Action=org.freedesktop.udisks.filesystem-mount
 ResultAny=yes
 [unlock]
-Identity=unix-user:*
+Identity=unix-user:plugdev
 Action=org.freedesktop.udisks.luks-unlock
 ResultAny=yes
 [eject]
-Identity=unix-user:*
+Identity=unix-user:plugdev
 Action=org.freedesktop.udisks.drive-eject
 ResultAny=yes
 [detach]
-Identity=unix-user:*
+Identity=unix-user:plugdev
 Action=org.freedesktop.udisks.drive-detach
 ResultAny=yes
 ```
