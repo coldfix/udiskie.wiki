@@ -31,7 +31,25 @@ Identity=unix-group:plugdev
 Action=org.freedesktop.udisks.drive-detach
 ResultAny=yes
 ```
+or the short version
+```
+[udiskie]
+Identity=unix-group:plugdev
+Action=org.freedesktop.udisks.*
+```
+make sure your user is in the plugdev group.  You can do this by running:
+```
+groups
+```
+if your user is not then simply
+```
+usermod -a -G plugdev $USER
+```
 
-Enjoy your udiskie.  This goes very well with JWM
-[Github Repo](https://github.com/joewing/jwm)
+Enjoy your udiskie.  This goes very well with JWM [Github Repo](https://github.com/joewing/jwm)
+
+Of course you can use the latest stable JWM from here:
+
+[JWM PPA](https://launchpad.net/~israeldahl/+archive/ubuntu/jwm)
+
 
