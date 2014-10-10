@@ -36,6 +36,7 @@ or the short version
 [udiskie]
 Identity=unix-group:plugdev
 Action=org.freedesktop.udisks.*
+ResultAny=yes
 ```
 make sure your user is in the plugdev group.  You can do this by running:
 ```
