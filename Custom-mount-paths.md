@@ -6,6 +6,6 @@ If you are using UDisks2 and want `/media` back as the mount location (which mak
 ENV{ID_FS_USAGE}=="filesystem|other|crypto", ENV{UDISKS_FILESYSTEM_SHARED}="1"
 ```
 
-See the corresponding [article in the archwiki](https://wiki.archlinux.org/index.php/Udisks#udisks2:_mount_to_.2Fmedia).
+See the corresponding [article in the archwiki](https://wiki.archlinux.org/index.php/Udisks#Mount_to_.2Fmedia_.28udisks2.29).
 
 If you are using UDisks2 and want custom mount locations for a specific user, you can symlink `/run/media/USER` to the desired location.
