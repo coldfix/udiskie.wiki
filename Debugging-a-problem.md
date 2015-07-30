@@ -35,12 +35,12 @@ polkit.addRule(function(action, subject) {
 
 Then monitor the polkit output via `journalctl -n 20 -f -u polkit.service`
 
-## dbus
-
-To monitor how udiskie (or other applications) actually talks to udisks, you can use `gdbus monitor --system --dest org.freedesktop.UDisks2`.
-
 ## udev
 
 It's often useful to have more information about a specific device, using e.g. `udevadm info /dev/sdb1`.
 
 To show what's happening while adding/removing devices, use `udevadm monitor` or even `udevadm monitor --env`.
+
+## dbus
+
+To monitor how udiskie (or other applications) actually talks to udisks, you can use `gdbus monitor --system --dest org.freedesktop.UDisks2`.
