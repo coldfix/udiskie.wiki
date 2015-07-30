@@ -1,7 +1,7 @@
 In cases where udiskie doesn't behave as expected, there are multiple possibilities where the problem may be located:
 
-- problem inside udiskie or with its config file
-- problem inside udisks
+- problem in udiskie or with its config file
+- problem in udisks
 - polkit permissions not configured apropriately
 - bad interaction with udev rules
 - incorrect usage of the dbus protocol
@@ -13,7 +13,14 @@ Therefore, when trying to find a solution for an issue it will often be necessar
 
 ## udiskie
 
-Start udiskie from the command line using the `-v` parameter and watch the output, e.g.: ``udiskie -v`
+Start udiskie from the command line using the `-v` parameter and watch the output, e.g.:
+
+```
+udiskie -v
+```
+
+To hook into the python debugger, add the line `import pdb; pdb.set_trace()` in the udiskie source at the relevant location. This is often better and easier than using logging to reason about the program execution.
+
 
 ## udisks
 
