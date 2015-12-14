@@ -18,6 +18,7 @@ If you want to do it the hard way:
     # a notification daemon (if you haven't already)
     sudo pacman -S xfce4-notifyd
 
+Note that udiskie depends furthermore on the `pyyaml` and `docopt` python packages but these don't need to be installed via pacman: The udiskie installation script can resolve these dependencies automatically and install them locally into the virtualenv.
 
 
 ## Remove global installation
@@ -62,7 +63,7 @@ Now there are several options, depending on your needs.
 
         git clone git://github.com/coldfix/udiskie -b master
         cd udiskie
-        python setup.py develop
+        python setup.py install
 
 - To install udiskie directly from github without adding a local checkout, type:
 
