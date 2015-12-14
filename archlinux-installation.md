@@ -2,7 +2,7 @@ Note that there is an official archlinux package that can be installed using pac
 
     sudo pacman -S udiskie
 
-To install udiskie manually on archlinux follow the instructions on this page. The instructions may also be useful for package maintainers.
+To install udiskie manually on archlinux follow the instructions on the remainder of this page. These instructions may also be useful for package maintainers.
 
 
 ## Dependencies
@@ -32,7 +32,7 @@ Remove any pre-existing udiskie installations:
 
 Depending on your needs, choose one of the following options:
 
-- Install the [latest stable release]
+- Install the [latest stable release](https://pypi.python.org/pypi/udiskie/)
 
         sudo pip install udiskie
 
