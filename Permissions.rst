@@ -41,3 +41,22 @@ is accessed from another login session. This includes, for example,
 - using a udev rule to unlock a device
 
 .. _polkit: http://www.freedesktop.org/wiki/Software/polkit/
+
+
+PolicyKit
+~~~~~~~~~
+
+Some systems still run on polkit's predecessor PolicyKit_, which has a
+different config format. For example, to authorize members of the *storage*
+group to use udiskie with the UDisks1, create the file
+``/etc/polkit-1/localauthority/50-local.d/10-udiskie.pkla`` with the following
+content:
+
+.. code-block:: cfg
+
+    [udiskie]
+    Identity=unix-group:storage
+    Action=org.freedesktop.udisks.filesystem-mount;org.freedesktop.udisks.luks-unlock;org.freedesktop.udisks.drive-eject;org.freedesktop.udisks.drive-detach
+    ResultAny=yes
+
+.. _PolicyKit: http://www.freedesktop.org/wiki/Software/PolicyKit/
