@@ -33,4 +33,11 @@ file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with the following contents:
 This configuration allows all members of the *storage* group to run
 udiskie.
 
+The *XXX-other-seat* class of permissions is required for cases where a device
+is accessed from another login session. This includes, for example,
+
+- running udiskie over SSH
+- running udiskie as systemd service
+- using a udev rule to unlock a device
+
 .. _polkit: http://www.freedesktop.org/wiki/Software/polkit/
