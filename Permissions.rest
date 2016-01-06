@@ -21,6 +21,7 @@ file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with the following contents:
         "org.freedesktop.udisks2.power-off-drive": YES,
         // required for udisks2 if using udiskie from another seat (e.g. systemd):
         "org.freedesktop.udisks2.filesystem-mount-other-seat": YES,
+        "org.freedesktop.udisks2.filesystem-unmount-others": YES,
         "org.freedesktop.udisks2.encrypted-unlock-other-seat": YES,
         "org.freedesktop.udisks2.eject-media-other-seat": YES,
         "org.freedesktop.udisks2.power-off-drive-other-seat": YES
