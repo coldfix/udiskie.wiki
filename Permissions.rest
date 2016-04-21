@@ -39,6 +39,7 @@ is accessed from another login session. This includes, for example,
 
 - running udiskie over SSH
 - running udiskie as systemd service
+- running udiskie in a cron job
 - using a udev rule to unlock a device
 
 .. _polkit: http://www.freedesktop.org/wiki/Software/polkit/
@@ -49,15 +50,26 @@ PolicyKit
 
 Some systems still run on polkit's predecessor PolicyKit_, which has a
 different config format. For example, to authorize members of the *storage*
-group to use udiskie with the UDisks1, create the file
-``/etc/polkit-1/localauthority/50-local.d/10-udiskie.pkla`` with the following
+group to use udiskie for all cases, create the file
+``/etc/polkit-1/localauthority/50-local.d/10-udisks.pkla`` with the following
 content:
 
 .. code-block:: cfg
 
-    [udiskie]
+    [udisks1]
     Identity=unix-group:storage
     Action=org.freedesktop.udisks.filesystem-mount;org.freedesktop.udisks.luks-unlock;org.freedesktop.udisks.drive-eject;org.freedesktop.udisks.drive-detach
     ResultAny=yes
+
+    [udisks2]
+    Identity=unix-group:storage
+    Action=org.freedesktop.udisks2.filesystem-mount,org.freedesktop.udisks2.encrypted-unlock,org.freedesktop.udisks2.eject-media,org.freedesktop.udisks2.power-off-drive
+    ResultAny=yes
+
+    [udisks2-other-seat]
+    Identity=unix-group:storage
+    Action=org.freedesktop.udisks2.filesystem-mount-other-seat,org.freedesktop.udisks2.filesystem-unmount-others,org.freedesktop.udisks2.encrypted-unlock-other-seat,org.freedesktop.udisks2.eject-media-other-seat,org.freedesktop.udisks2.power-off-drive-other-seat
+    ResultAny=yes
+
 
 .. _PolicyKit: http://www.freedesktop.org/wiki/Software/PolicyKit/
