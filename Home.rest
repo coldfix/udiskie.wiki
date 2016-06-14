@@ -34,10 +34,12 @@ Documentation
 
 Miscellaneous:
 
+- `Using udiskie as a library?`_
 - `Custom mount paths`_
 - `Acquiring debug information`_
 - `Miscellaneous`_
 
+.. _`Using udiskie as a library?`: https://github.com/coldfix/udiskie/wiki/Python-API
 .. _Usage: https://github.com/coldfix/udiskie/wiki/Usage
 .. _Permissions: https://github.com/coldfix/udiskie/wiki/Permissions
 .. _Installation: https://github.com/coldfix/udiskie/wiki/Installation
