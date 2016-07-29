@@ -42,7 +42,15 @@ is accessed from another login session. This includes, for example,
 - running udiskie in a cron job
 - using a udev rule to unlock a device
 
+In order to handle internal devices or devices that are mentioned in your
+``/etc/fstab``, you have to further add permissions of the form
+``org.freedesktop.udisks2.XXX-system`` or
+``org.freedesktop.udisks2.XXX-fstab``. For more information, see the
+documentation of `UDisks2 permissions`_.
+
+
 .. _polkit: http://www.freedesktop.org/wiki/Software/polkit/
+.. _UDisks2 permissions: https://udisks.freedesktop.org/docs/latest/udisks-polkit-actions.html
 
 
 PolicyKit
