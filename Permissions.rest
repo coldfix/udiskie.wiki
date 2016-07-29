@@ -63,12 +63,12 @@ content:
 
     [udisks2]
     Identity=unix-group:storage
-    Action=org.freedesktop.udisks2.filesystem-mount,org.freedesktop.udisks2.encrypted-unlock,org.freedesktop.udisks2.eject-media,org.freedesktop.udisks2.power-off-drive
+    Action=org.freedesktop.udisks2.filesystem-mount;org.freedesktop.udisks2.encrypted-unlock;org.freedesktop.udisks2.eject-media;org.freedesktop.udisks2.power-off-drive
     ResultAny=yes
 
     [udisks2-other-seat]
     Identity=unix-group:storage
-    Action=org.freedesktop.udisks2.filesystem-mount-other-seat,org.freedesktop.udisks2.filesystem-unmount-others,org.freedesktop.udisks2.encrypted-unlock-other-seat,org.freedesktop.udisks2.eject-media-other-seat,org.freedesktop.udisks2.power-off-drive-other-seat
+    Action=org.freedesktop.udisks2.filesystem-mount-other-seat;org.freedesktop.udisks2.filesystem-unmount-others;org.freedesktop.udisks2.encrypted-unlock-other-seat;org.freedesktop.udisks2.eject-media-other-seat;org.freedesktop.udisks2.power-off-drive-other-seat
     ResultAny=yes
 
 
