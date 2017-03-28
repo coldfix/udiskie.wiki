@@ -1,77 +1,62 @@
 This page describes how you can install udiskie into a virtual environment (no root permissions required). This is useful to quickly test new development branches or the most recent master commit without having to install udiskie on the system level. This article is mainly targeted at users of archlinux but may be useful for others as well.
 
-## Dependencies
-
-First, install udiskie's dependencies. This can be done by first installing udiskie from the archlinux community package and then immediately uninstalling it but leaving its dependencies:
+Note that if you want to install a regular release, there is an official archlinux package that can be installed using pacman:
 
     sudo pacman -S udiskie
-    sudo pacman -R udiskie
 
-If you want to do it the hard way:
+To install udiskie *manually* on archlinux follow the instructions on the remainder of this page. These instructions may also be useful for package maintainers.
 
-    # minimum requirements:
-    sudo pacman -S udisks2 python-gobject
 
-    # recommended:
-    sudo pacman -S gtk3 libnotify gettext
+## Dependencies
 
-    # a notification daemon (if you haven't already)
+Install the following dependencies:
+
+    sudo pacman -S udisks2 python-gobject python-setuptools python-docopt
+    sudo pacman -S gtk3 libnotify gettext python-keyutils keyutils python-yaml
     sudo pacman -S xfce4-notifyd
 
-Note that udiskie depends furthermore on the `pyyaml` and `docopt` python packages but these don't need to be installed via pacman: The udiskie installation script can resolve these dependencies automatically and install them locally into the virtualenv.
+(Only the first line is *strictly* required, depending on the level of features
+you are going to use.)
 
+## Remove global installations
 
-## Remove global installation
+Remove any pre-existing udiskie installations:
 
-If you have a system-level udiskie installation, remove it to make ensure that the local version will be loaded instead of the global one. I can't reproduce this issue right now, but I believe this has happened to me a few times. On archlinux:
-
-    sudo pacman -R udiskie
-    sudo pip uninstall udiskie
-
-
-## Prepare a virtualenv
-
-If not already installed, get [virtualenv](https://virtualenv.readthedocs.org/en/latest/):
-
-    sudo pacman -S python-virtualenv
-
-Now we finally get to working with commands that do not require any root access anymore. First, create and activate a virtualenv as follows:
-
-    virtualenv TESTENV --system-site-packages
-    source TESTENV/bin/activate
-
-Install the following python packages (optional):
-
-    pip install keyutils    # for caching passwords
+    sudo pacman -R udiskie        # remove system package
+    sudo pip uninstall udiskie    # remove root installation
+    pip uninstall udiskie         # remove non-root installation
 
 
 ## Install udiskie
 
-Reactivate the virtualenv if you deactivated it or opened a new terminal session:
+Depending on your needs, choose one of the following options:
 
-    source TESTENV/bin/activate
+- Install the [latest stable release](https://pypi.python.org/pypi/udiskie/)
 
-Now there are several options, depending on your needs.
+        pip install --user udiskie
 
-- To instruct your python to load udiskie from a local working directory every time (i.e. any changes you make to the code will be visible immediately without re-installing), proceed as follows:
+- Install the most recent commit from a github branch (here `master`):
 
-        git clone git://github.com/coldfix/udiskie -b master
-        cd udiskie
-        python setup.py develop
+        pip install --user git+git://github.com/coldfix/udiskie@master
 
-- If you want to have a static udiskie installation from a local checkout (i.e. changes will not be visible until you update/re-install udiskie):
+- Install from a local checkout
 
         git clone git://github.com/coldfix/udiskie -b master
         cd udiskie
-        python setup.py install
 
-- To install udiskie directly from github without adding a local checkout, type:
+        # Load udiskie directly from the current directory every time, i.e. any changes
+        # you make to the code will be visible immediately without re-installing:
+        python setup.py develop --user
 
-        pip install git+git://github.com/coldfix/udiskie@master
+        # OR: install current snapshot:
+        python setup.py install --user
 
+Note that the `--user` performs a non-root installation into the `~/.local/` prefix. To
+make use of this installation, you have to add `~/.local/bin` to your `$PATH`. I recommend
+to add this line to your `~/.bashrc`:
 
-## Run udiskie
+    export PATH=$HOME/.local/bin:$PATH
 
-In new terminal sessions don't forget to activate the virtualenv, then just type:
-
-    udiskie
+You can of course alternatively drop the `--user` option and install udiskie in a
+[virtualenv](https://virtualenv.pypa.io/en/stable/) instead or even on system level
+using `sudo`.

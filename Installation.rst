@@ -21,11 +21,9 @@ OS specific guides
 There are OS specific guides on how to setup udiskie manually:
 
 - `Ubuntu/Debian installation guide`_
-- `Archlinux installation guide`_
 - `Installing from github or a local checkout (archlinux)`_
 
 .. _`Ubuntu/Debian installation guide`: Ubuntu-Debian-installation-guide
-.. _`Archlinux installation guide`: archlinux-installation
 .. _`Installing from github or a local checkout (archlinux)`: Installing-from-github-or-local-checkout-(non-root-installation)
 
 
