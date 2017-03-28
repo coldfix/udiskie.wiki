@@ -1,25 +1,15 @@
 Before you set off to install udiskie the hard way, look if there is a package
 for your distribution:
 
-Archlinux::
+.. code-block:: bash
 
-    sudo pacman -S udiskie
+    sudo pacman -S udiskie                  # Archlinux
+    sudo apt-get install python3-udiskie    # Debian (unstable/testing)
+    sudo dnf install python3-udiskie        # Fedora 23
+    sudo emerge sys-fs/udiskie              # Gentoo (outdated udiskie version)
+    sudo slpkg -s sbo udiskie               # Slackware
 
-Debian (unstable/testing)::
-
-    sudo apt-get install python3-udiskie
-
-Fedora 23::
-
-    sudo dnf install python3-udiskie
-
-Gentoo (outdated udiskie version)::
-
-    sudo emerge sys-fs/udiskie
-
-Slackware (using slpkg_ to install the udiskie package on slackbuilds_)::
-
-    sudo slpkg -s sbo udiskie
+(slpkg_ installs the udiskie from slackbuilds_)
 
 .. _slpkg: https://github.com/dslackw/slpkg
 .. _slackbuilds: http://slackbuilds.org/repository/14.1/system/udiskie/?search=udiskie
@@ -35,7 +25,7 @@ There are OS specific guides on how to setup udiskie manually:
 - `Installing from github or a local checkout (archlinux)`_
 
 .. _`Ubuntu/Debian installation guide`: Ubuntu-Debian-installation-guide
-.. _`Archlinux installation guide`: Installing-from-github-or-local-checkout-(non-root-installation)
+.. _`Archlinux installation guide`: archlinux-installation
 .. _`Installing from github or a local checkout (archlinux)`: Installing-from-github-or-local-checkout-(non-root-installation)
 
 
