@@ -1,3 +1,8 @@
+This article is for automounting devices that have not been unlocked by udiskie. If you're
+looking for a way to automatically unlock devices using keyfiles, see
+[here](https://github.com/coldfix/udiskie/wiki/Automatic-LUKS-unlocking).
+
+
 One can automount LUKS-cleartext-devices with udiskie, even if they have not been unlocked using udiskie (for example unlocking by udev-rule).
 
 To do this, however, two udisks-properties have to be modified: `udisks_system` and `udisks_auto`.
