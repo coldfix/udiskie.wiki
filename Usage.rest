@@ -10,8 +10,8 @@ In a **desktop environment** (such as gnome, kde, mate, xfce, cinnamon, …) you
 can just add udiskie to the list of autostarted applications (without the
 trailing ``&``).
 
-Currently, the default mode is that udiskie does automatically mount newly
-inserted devices and shows notifications but does not show a system tray. You
+Currently, the default mode is that udiskie **does** automatically mount newly
+inserted devices and shows notifications but **does not** show a system tray. You
 can explicitly request or disable individual features using the command line.
 For example::
 
