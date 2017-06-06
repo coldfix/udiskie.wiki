@@ -59,4 +59,13 @@ to add this line to your `~/.bashrc`:
 
 You can of course alternatively drop the `--user` option and install udiskie in a
 [virtualenv](https://virtualenv.pypa.io/en/stable/) instead or even on system level
-using `sudo`.
+using `sudo`. For example:
+
+    sudo pacman -R udiskie
+    sudo pacman -S python-virtualenv
+    virtualenv --system-site-packages ENV
+    source ENV/bin/activate
+    git clone https://github.com/coldfix/udiskie
+    cd udiskie
+    python setup.py develop
+    udiskie -v
