@@ -36,6 +36,9 @@ python using PyGI to access the DBus API:
 
 For more information, see the `PyGI Gio documentation`_. For more examples
 take a look at the udiskie source itself. In particular, consider the modules
-`udiskie.dbus`, `udiskie.async`, `udiskie.udisks2`
+`udiskie.dbus`_, `udiskie.async_`_, `udiskie.udisks2`_.
 
 .. _PyGI Gio documentation: http://lazka.github.io/pgi-docs/index.html#Gio-2.0
+.. _udiskie.dbus:           https://github.com/coldfix/udiskie/blob/master/udiskie/dbus.py
+.. _udiskie.async_:         https://github.com/coldfix/udiskie/blob/master/udiskie/async_.py
+.. _udiskie.udisks2:        https://github.com/coldfix/udiskie/blob/master/udiskie/udisks2.py
