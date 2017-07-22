@@ -9,6 +9,12 @@ See Permissions_.
 .. _Permissions: https://github.com/coldfix/udiskie/wiki/Permissions
 
 
+I can't modify files on my NTFS device
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Please install the ``ntfs-3g`` driver.
+
+
 Mount directories don't get deleted at shutdown
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
