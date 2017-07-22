@@ -1,22 +1,23 @@
-Troubleshooting
-===============
+Permissions
+~~~~~~~~~~~
 
-I don't have permissions to mount/unmount/unlock a device
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+**Problem:** I don't have permissions to mount/unmount/unlock a device.
 
-See Permissions_.
+**Solution:** See Permissions_.
 
 .. _Permissions: https://github.com/coldfix/udiskie/wiki/Permissions
 
 
-I can't modify files on my NTFS device
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+NTFS: read-only
+~~~~~~~~~~~~~~~
 
-Please install the ``ntfs-3g`` driver.
+**Problem:** I can't modify files on my NTFS device.
+
+**Solution:** Please install the ``ntfs-3g`` driver.
 
 
-Mount directories don't get deleted at shutdown
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Mount directories not reused
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Problem:** Directories created by auto mount don't get deleted at shutdown, drives will
 be mounted to numbered directories next time (#104)
@@ -30,8 +31,10 @@ deleted at every reboot. Add the following line to ``/etc/fstab``: ``tmpfs
 /media tmpfs nodev,nosuid,size=1M 0 0``
 
 
+Debug information
+~~~~~~~~~~~~~~~~~
+
 How do I obtain debug information?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 See `Acquiring debug information`_
 

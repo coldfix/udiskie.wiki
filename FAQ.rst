@@ -1,6 +1,3 @@
-FAQ
-~~~
-
 - `Automatic LUKS unlocking`_
 - `Using udiskie as a library?`_
 - `Custom mount paths`_
