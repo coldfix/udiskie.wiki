@@ -1,7 +1,7 @@
 *udiskie* requires permission for some polkit_ actions which are usually
 granted when using a desktop environment. If your login session is not
 properly activated you may need to customize your polkit settings. Create the
-file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with the following contents:
+file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644``, and with the following contents:
 
 .. code-block:: javascript
 
