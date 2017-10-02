@@ -38,4 +38,4 @@ How do I obtain debug information?
 
 See `Acquiring debug information`_
 
-.. _Acquiring debug information: https://github.com/coldfix/udiskie/wiki/Debugging-a-problem
+.. _Acquiring debug information: https://github.com/coldfix/udiskie/wiki/Debug-Info
