@@ -21,7 +21,7 @@ as CDs or flash drives from userspace. Its features include:
 - an extensible code base (python)
 - a maintainer who is open for suggestions;)
 
-All features can be indidually enabled or disabled (yes, you can submit
+All features can be individually enabled or disabled (yes, you can submit
 unmaintainable code and make me salty!)
 
 .. _UDisks: http://www.freedesktop.org/wiki/Software/udisks
