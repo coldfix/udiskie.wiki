@@ -1,3 +1,11 @@
+After having installed, try starting udiskie from a terminal to check if there
+are any errors::
+
+    udiskie
+
+This starts udiskie in the foreground.  If no errors are shown, you are good
+to proceed. The process can be stopped by hitting <Ctrl>+C.
+
 To start udiskie as a background program in a **stand-alone window manager**
 add the following line to your ``~/.xinitrc``::
 
