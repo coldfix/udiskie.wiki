@@ -31,6 +31,17 @@ deleted at every reboot. Add the following line to ``/etc/fstab``: ``tmpfs
 /media tmpfs nodev,nosuid,size=1M 0 0``
 
 
+Long delay before mounting
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Problem:** If there is a significant (30s-60s or more) delay before mounting
+devices, it could be due to libnotify trying to start a notification daemon
+but not having one installed.
+
+**Solution:** Start udiskie with notifications disabled (``udiskie -N`` or set
+``notify: false`` in the config file), or install a notification daemon.
+
+
 Debug information
 ~~~~~~~~~~~~~~~~~
 

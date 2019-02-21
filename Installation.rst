@@ -14,6 +14,10 @@ for your distribution:
 .. _slpkg: https://github.com/dslackw/slpkg
 .. _slackbuilds: http://slackbuilds.org/repository/14.1/system/udiskie/?search=udiskie
 
+You should also install a notification daemon (I personally recommend
+``xfce4-notifyd``) or disable notifications in udiskie (``udiskie -N`` or set
+``notify: false`` in the config file).
+
 
 OS specific guides
 ~~~~~~~~~~~~~~~~~~
