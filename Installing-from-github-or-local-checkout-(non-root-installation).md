@@ -35,6 +35,10 @@ Depending on your needs, choose one of the following options:
 
         pip install --user udiskie
 
+- If you have [pipx](https://github.com/pipxproject/pipx), this is better:
+
+        pipx install udiskie
+
 - Install the most recent commit from a github branch (here `master`):
 
         pip install --user git+git://github.com/coldfix/udiskie@master
