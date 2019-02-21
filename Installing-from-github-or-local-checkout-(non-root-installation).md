@@ -73,3 +73,8 @@ using `sudo`. For example:
     cd udiskie
     python setup.py develop
     udiskie -v
+
+
+## Install Icons
+
+Lastly, if you install udiskie as user and plan to use the system tray, you have to install the action icons manually, see [Gtk Icons](https://github.com/coldfix/udiskie/wiki/Installation#gtk-icons)
