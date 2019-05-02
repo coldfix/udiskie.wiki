@@ -18,7 +18,7 @@ You should also install a notification daemon (I personally recommend
 ``xfce4-notifyd``) or disable notifications in udiskie (``udiskie -N`` or set
 ``notify: false`` in the config file).
 
-Note: Debian Stretch main stable lists udiskie 1.5.1. In case this is your install choice ``sudo apt-get install udiskie``, note that Man Page https://raw.githubusercontent.com/coldfix/udiskie/master/doc/udiskie.8.txt refers to ``device_config:`` If you use a configuration file, please, replace device_config: with ``ignore_device:`` 
+Note: Debian Stretch main stable lists package ``udiskie (1.5.1-2)`` https://packages.debian.org/stretch/udiskie. In case this is your install choice ``sudo apt-get install udiskie``, note that Man Page https://raw.githubusercontent.com/coldfix/udiskie/master/doc/udiskie.8.txt refers to ``device_config:`` If you use a configuration file, please, replace ``device_config:`` with ``ignore_device:`` 
 
 OS specific guides
 ~~~~~~~~~~~~~~~~~~
