@@ -35,6 +35,10 @@ Depending on your needs, choose one of the following options:
 
         pip install --user udiskie
 
+- If you have [pipx](https://github.com/pipxproject/pipx), this is better:
+
+        pipx install udiskie
+
 - Install the most recent commit from a github branch (here `master`):
 
         pip install --user git+git://github.com/coldfix/udiskie@master
@@ -69,3 +73,8 @@ using `sudo`. For example:
     cd udiskie
     python setup.py develop
     udiskie -v
+
+
+## Install Icons
+
+Lastly, if you install udiskie as user and plan to use the system tray, you have to install the action icons manually, see [Gtk Icons](https://github.com/coldfix/udiskie/wiki/Installation#gtk-icons)
