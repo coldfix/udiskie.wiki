@@ -38,14 +38,14 @@ First grep the following required runtime dependencies:
 
 - setuptools_
 - PyGObject_
-- UDisks_ (UDisks1 or UDisks2)
-- docopt_ (can automatically be installed by pip)
+- UDisks_ (UDisks2)
+- docopt_
 
-Optional runtime dependencies:
+Recommended runtime dependencies:
 
 - GTK3 (+introspection) for tray icon and password prompt. GTK2 also works if not using the tray icon.
 - libnotify (+introspection)
-- the notification daemon of your choice
+- notification daemon of your choice
 - PyYAML_ for config file (can automatically be installed by pip)
 - python-keyutils_ 0.3 to cache passwords
 
