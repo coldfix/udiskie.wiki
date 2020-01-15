@@ -23,11 +23,11 @@ inserted devices and shows notifications but **does not** show a system tray. Yo
 can explicitly request or disable individual features using the command line.
 For example::
 
-    udiskie --no-automount --no-notify --tray --use-udisks2
+    udiskie --no-automount --no-notify --tray
 
 The same, using short options::
 
-    udiskie -ANt2
+    udiskie -ANt
 
 Default values for options can also be specified in the config file. See the
 `Man Page`_ for more info.
