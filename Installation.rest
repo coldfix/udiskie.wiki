@@ -4,7 +4,7 @@ for your distribution:
 .. code-block:: bash
 
     sudo pacman -S udiskie                  # Archlinux
-    sudo apt-get install python3-udiskie    # Debian (unstable/testing)
+    sudo apt-get install udiskie            # Debian (unstable/testing)
     sudo dnf install python3-udiskie        # Fedora 23
     sudo emerge sys-fs/udiskie              # Gentoo (outdated udiskie version)
     sudo slpkg -s sbo udiskie               # Slackware
