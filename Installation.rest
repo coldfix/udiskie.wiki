@@ -5,7 +5,8 @@ for your distribution:
 
     sudo pacman -S udiskie                  # Archlinux
     sudo apt-get install udiskie            # Debian (unstable/testing)
-    sudo dnf install python3-udiskie        # Fedora 23
+    sudo dnf install udiskie                # Fedora
+    sudo rpm-ostree install udiskie         # Fedora ostree
     sudo emerge sys-fs/udiskie              # Gentoo (outdated udiskie version)
     sudo slpkg -s sbo udiskie               # Slackware
     sudo xbps-install udiskie               # Void Linux
