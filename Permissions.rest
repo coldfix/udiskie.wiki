@@ -22,7 +22,6 @@ file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644``, and wi
         "org.freedesktop.udisks2.filesystem-mount-other-seat": YES,
         "org.freedesktop.udisks2.filesystem-unmount-others": YES,
         "org.freedesktop.udisks2.encrypted-unlock-other-seat": YES,
-        "org.freedesktop.udisks2.encrypted-unlock-system": YES,
         "org.freedesktop.udisks2.eject-media-other-seat": YES,
         "org.freedesktop.udisks2.power-off-drive-other-seat": YES
       };
