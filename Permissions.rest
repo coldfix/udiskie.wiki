@@ -1,7 +1,12 @@
 *udiskie* requires permission for some polkit_ actions which are usually
 granted when using a desktop environment. If your login session is not
-properly activated you may need to customize your polkit settings. Create the
-file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644``, and with the following contents:
+properly activated you may need to customize your polkit settings.
+
+The following is an example of how to grant mount permissions to use all
+udiskie functions to all members of the *storage* group (you could of course
+choose any other group). To do so, create the file
+``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644`` and the
+following contents:
 
 .. code-block:: javascript
 
@@ -22,6 +27,7 @@ file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644``, and wi
         "org.freedesktop.udisks2.filesystem-mount-other-seat": YES,
         "org.freedesktop.udisks2.filesystem-unmount-others": YES,
         "org.freedesktop.udisks2.encrypted-unlock-other-seat": YES,
+        "org.freedesktop.udisks2.encrypted-unlock-system": YES,
         "org.freedesktop.udisks2.eject-media-other-seat": YES,
         "org.freedesktop.udisks2.power-off-drive-other-seat": YES
       };
@@ -29,9 +35,6 @@ file ``/etc/polkit-1/rules.d/50-udiskie.rules`` with permissions ``644``, and wi
         return permission[action.id];
       }
     });
-
-This configuration allows all members of the *storage* group to run
-udiskie.
 
 The *XXX-other-seat* class of permissions is required for cases where a device
 is accessed from another login session. This includes, for example,
