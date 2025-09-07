@@ -66,4 +66,18 @@ sudo zypper install udiskie
 sudo nixos-rebuild switch
 ```
 
+## Gentoo
+
+1. Update package database.
+
+```bash
+sudo emaint --auto sync
+```
+
+2. Compile and install udiskie
+
+```bash
+sudo emerge -a udiskie
+```
+
 
