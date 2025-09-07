@@ -6,7 +6,7 @@ Some examples are given below:
 1. Update package database.
 
 ```bash
-sudo pacman -Sy
+sudo pacman -Syu
 ```
 
 2. Install udiskie.
