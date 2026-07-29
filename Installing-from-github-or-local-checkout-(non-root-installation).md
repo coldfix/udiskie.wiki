@@ -12,7 +12,7 @@ To install udiskie *manually* on archlinux follow the instructions on the remain
 Install the following dependencies:
 
     sudo pacman -S udisks2 python-gobject python-setuptools python-docopt
-    sudo pacman -S gtk3 libnotify gettext python-keyutils keyutils python-yaml
+    sudo pacman -S gtk3 libnotify gettext keyutils python-yaml
     sudo pacman -S xfce4-notifyd
 
 (Only the first line is *strictly* required, depending on the level of features
